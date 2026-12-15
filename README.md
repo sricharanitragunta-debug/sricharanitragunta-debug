@@ -1,6 +1,7 @@
 <h1 align="center">Hi 👋, I'm I am FULL STACK UI,PYTHON DEVELOPER from India</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
 <img align="right" alt="Coding" width="400" src="https://t3.ftcdn.net/jpg/06/01/17/18/360_F_601171862_l7yZ0wujj8o2SowiKTUsfLEEx8KunYNd.jpg">
+
 - 🔭 I’m currently working on **Employee Database Management System**
 
 - 🌱 I’m currently learning **Python,,html,css,bootstrap,mysql,Django**
@@ -17,6 +18,8 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/sricharan-itragunta-b6b350380/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/sricharan-itragunta-b6b350380/" height="30" width="40" /></a>
+<a href="https://www.hackerrank.com/https://www.hackerrank.com/contests/pythoncoding/challenges" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="https://www.hackerrank.com/contests/pythoncoding/challenges" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
